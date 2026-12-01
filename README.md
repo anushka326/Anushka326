@@ -5,12 +5,11 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Anushka Pise</h1>
-<h3 align="center">🚀AI Engineer | Software Engineer | Full Stack Developer | AI & Data Science Undergraduate from India 🇮🇳</h3>
+<h3 align="center">🤖 AI Engineer | Full-Stack Developer | AI & Data Science Undergraduate from India 🇮🇳</h3>
 
 ---
 
 - 🔭 **Currently Building:** AI-powered applications, intelligent automation systems, and scalable full-stack solutions
-- 🌱 **Currently Learning:** DSA, System Design, Agentic AI, Cloud Computing & Backend Engineering
 - 👯 **Looking to Collaborate On:** Open Source, AI/ML Projects, Full Stack Applications & Hackathons
 - 🤝 **Looking for Help With:** Distributed Systems, Cloud-Native Development & Production AI Systems
 - 💬 **Ask Me About:** Artificial Intelligence, Machine Learning, Generative AI, Python, React, FastAPI, Full Stack Development & Software Engineering
@@ -75,37 +74,37 @@ An AI & Data Science undergraduate passionate about building intelligent softwar
 <tr>
 <td width="50%">
 
-### 🏛️ JanSathi AI
-> **AI-Powered Government Scheme Assistant**
+### 🌱 FoodFresh AI
+> **Multimodal AI-Powered Food Intelligence Platform**
 
-🤖 An intelligent platform that simplifies access to government welfare schemes through AI-driven eligibility analysis, smart recommendations, and easy-to-understand explanations.
+An AI-powered food intelligence platform that identifies food items, classifies freshness, predicts shelf life and helps households prioritize groceries through an intelligent Eat First pantry. It also provides personalized recipe recommendations and conversational food-preservation assistance.
 
 **⚙️ Tech Stack:**  
-React • Tailwind CSS • FastAPI • Python • MongoDB • Gemini AI • RAG
+Python • FastAPI • React 19 • Vite • PyTorch • GroundingDINO • SigLIP-2 • ResNet-18 • Scikit-learn • Groq API • SQLite
 
 🔗 **Repository:**  
-https://github.com/anushka326/JanSathiAi
+https://github.com/anushka326/FoodFreshAI
 
 🌐 **Live Demo:**  
-*Coming Soon*
+https://anushka326.github.io/FoodFreshAI/
 
 </td>
 
 <td width="50%">
 
-### 💼 IntelliHire
-> **AI Hiring Intelligence Platform**
+### 📚 TEXTA — AI Document Retrieval
+> **Retrieval-Augmented Generation (RAG) Application**
 
-📄 An AI-powered recruitment platform that performs semantic resume analysis, intelligent candidate ranking, skill extraction, and explainable hiring recommendations.
+An end-to-end AI document question-answering platform that extracts PDF content, supports OCR fallback, generates embeddings, retrieves semantically relevant document chunks and generates context-aware responses with source citations. It also supports PDF report generation.
 
 **⚙️ Tech Stack:**  
-React • FastAPI • Python • MongoDB • FAISS • Sentence Transformers • Gemini API
+Python • FastAPI • React • Node.js • Express.js • MongoDB • Sentence Transformers • FAISS • Gemini API • Tesseract OCR
 
 🔗 **Repository:**  
-https://github.com/anushka326/IntelliHire
+https://github.com/anushka326/AI-Document-Retrieval-using-RAG
 
 🌐 **Live Demo:**  
-*Coming Soon*
+https://texta-eight.vercel.app/
 
 </td>
 </tr>
@@ -113,13 +112,63 @@ https://github.com/anushka326/IntelliHire
 <tr>
 <td width="50%">
 
-### 🌱 CarbonWise AI
-> **AI-Powered Sustainability Platform**
+### 💼 IntelliHire
+> **AI-Powered Hiring Intelligence Platform**
 
-♻️ A smart sustainability platform that helps users monitor their carbon footprint and provides AI-generated recommendations for adopting eco-friendly lifestyle habits.
+A full-stack AI recruitment platform that goes beyond traditional keyword-based resume screening through semantic resume-job matching, candidate ranking, skill relevance analysis and explainable AI-generated hiring insights.
 
 **⚙️ Tech Stack:**  
-React • Flask • Python • MongoDB • Gemini AI
+React • Vite • Tailwind CSS • FastAPI • Python • MongoDB • FAISS • Sentence Transformers • Gemini API
+
+🔗 **Repository:**  
+https://github.com/anushka326/IntelliHire
+
+</td>
+
+<td width="50%">
+
+### 🇮🇳 JanSathi AI
+> **AI-Powered Government Scheme Discovery & Eligibility Assistant**
+
+An intelligent platform that helps Indian citizens discover relevant central and state government schemes, evaluate eligibility, receive personalized recommendations, scan documents for profile extraction and understand government schemes through conversational AI.
+
+**⚙️ Tech Stack:**  
+React • TypeScript • FastAPI • Python • MongoDB • Gemini API • RAG • OCR
+
+🔗 **Repository:**  
+https://github.com/anushka326/JanSathiAi
+
+🌐 **Live Demo:**  
+https://jan-sathi-ai-puce.vercel.app/
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🐞 TraceBug.ai
+> **Intelligent Autonomous QA Agent**
+
+An autonomous AI-powered QA agent that explores websites using only their URL, navigates pages and workflows, detects UI, functional, navigation and form-validation bugs, and generates evidence-backed bug reports.
+
+**⚙️ Tech Stack:**  
+Python • FastAPI • Playwright • React • TypeScript • AI/LLMs
+
+🚧 **Status:**  
+In Development
+
+</td>
+
+<td width="50%">
+
+### 🌍 CarbonWise AI
+> **AI-Powered Carbon Footprint & Sustainability Platform**
+
+An interactive sustainability platform that enables users to calculate their carbon footprint, monitor emissions through analytics dashboards, receive AI-generated sustainability recommendations and participate in carbon-reduction challenges.
+
+**⚙️ Tech Stack:**  
+React • Vite • Node.js • Express.js • MongoDB • Gemini AI • JWT • Recharts
 
 🔗 **Repository:**  
 https://github.com/anushka326/CarbonWise-AI
@@ -128,42 +177,18 @@ https://github.com/anushka326/CarbonWise-AI
 https://carbon-wise-ai-six.vercel.app/
 
 </td>
-
-<td width="50%">
-
-### 🌐 Personal Portfolio
-> **Developer Portfolio Website**
-
-💻 A modern, responsive portfolio showcasing my projects, technical skills, research work, certifications, and developer journey with a clean UI and smooth user experience.
-
-**⚙️ Tech Stack:**  
-React • Vite • Tailwind CSS • Framer Motion
-
-🔗 **Repository:**  
-https://github.com/anushka326/self-portfolio
-
-🌐 **Live Website:**  
-https://self-portfolio-rho-ruby.vercel.app/
-
-</td>
 </tr>
 
 <tr>
 <td colspan="2">
 
-### 📚 AI Document Retrieval using RAG
-> **Retrieval-Augmented Generation (RAG) Application**
+### 🔐 SecureIoT AI
+> **AI-Driven IoT Security Platform**
 
-🔍 An intelligent document question-answering system that combines vector embeddings, semantic search, and Large Language Models to retrieve relevant information and generate context-aware responses.
-
-**⚙️ Tech Stack:**  
-Python • FastAPI • LangChain • FAISS • Gemini AI • Vector Database
-
-🔗 **Repository:**  
-https://github.com/anushka326/AI-Document-Retrieval-using-RAG
+An intelligent IoT security project focused on adaptive access control and connected-device security monitoring.
 
 🌐 **Live Demo:**  
-https://texta-eight.vercel.app/
+https://secure-eight.vercel.app/
 
 </td>
 </tr>
