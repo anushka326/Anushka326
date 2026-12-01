@@ -1,7 +1,7 @@
 <!-- ===================== COVER ===================== -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Anushka326/Anushka326/main/cover_image.png" width="100%" />
+  <img src="https://raw.githubusercontent.com/anushka326/Anushka326/main/cover_banner.png" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Anushka Pise</h1>
@@ -175,20 +175,6 @@ https://github.com/anushka326/CarbonWise-AI
 
 🌐 **Live Demo:**  
 https://carbon-wise-ai-six.vercel.app/
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2">
-
-### 🔐 SecureIoT AI
-> **AI-Driven IoT Security Platform**
-
-An intelligent IoT security project focused on adaptive access control and connected-device security monitoring.
-
-🌐 **Live Demo:**  
-https://secure-eight.vercel.app/
 
 </td>
 </tr>
